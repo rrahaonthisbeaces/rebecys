@@ -15,13 +15,13 @@ import { getFirestore } from "firebase/firestore";
 // };
 
 const firebaseConfig = {
-  apiKey: "AIzaSyDTQjEBkzzggshEQ2G6biQtm7dqqIKp--4",
-  authDomain: "caracio0gm0.firebaseapp.com",
-  projectId: "caracio0gm0",
-  storageBucket: "caracio0gm0.firebasestorage.app",
-  messagingSenderId: "606904838728",
-  appId: "1:606904838728:web:27b530115adc22bab9067d",
-  measurementId: "G-2FQ1DYZK3D"
+  apiKey: "AIzaSyBecssz_WTIGut9n8LxygvBwQ2--j8NM1o",
+  authDomain: "reglemaso.firebaseapp.com",
+  projectId: "reglemaso",
+  storageBucket: "reglemaso.firebasestorage.app",
+  messagingSenderId: "1020235462725",
+  appId: "1:1020235462725:web:8611fd2efd051ccffecb2c",
+  measurementId: "G-YKRBLXL7G0"
 };
 
 // Initialize Firebase
